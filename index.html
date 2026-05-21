@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SweetBite Cookies</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #4b2e2e;
+      overflow-x: hidden;
+      background: linear-gradient(to bottom, #fff1f2, #fff7ed);
+    }
+
+    .floating-bg {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(90px);
+      opacity: 0.4;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .blob1 {
+      width: 350px;
+      height: 350px;
+      background: #f9a8d4;
+      top: -80px;
+      left: -80px;
+    }
+
+    .blob2 {
+      width: 400px;
+      height: 400px;
+      background: #fdba74;
+      bottom: -100px;
+      right: -100px;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-20px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .card-hover:hover {
+      transform: translateY(-10px) scale(1.03);
+    }
+
+    .fade-in {
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Background -->
+  <div class="floating-bg">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-8 py-5 backdrop-blur-lg bg-white/40 border-b border-white/30 sticky top-0 z-50 shadow-sm">
+    <h1 class="text-3xl font-semibold text-rose-900 tracking-[3px]" style="font-family: 'Cormorant Garamond', serif;">
+      SweetBite
+    </h1>
+
+    <ul class="flex gap-6 text-sm md:text-base font-medium text-rose-800">
+      <li><a href="#about" class="hover:text-pink-500 transition">Tentang</a></li>
+      <li><a href="#products" class="hover:text-pink-500 transition">Produk</a></li>
+      <li><a href="#services" class="hover:text-pink-500 transition">Layanan</a></li>
+      <li><a href="#contact" class="hover:text-pink-500 transition">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="grid md:grid-cols-2 items-center px-8 md:px-20 py-20 gap-12">
+    <div class="fade-in">
+      <span class="bg-pink-200 text-rose-900 px-4 py-2 rounded-full text-sm font-semibold shadow-md">
+        Premium Handmade Cookies
+      </span>
+
+      <h2 class="text-5xl md:text-6xl leading-tight mt-6 text-rose-950" style="font-family: 'Cormorant Garamond', serif; font-weight: 700;">
+        Elegant Cookies
+        <br />
+        Taste of Luxury
+      </h2>
+
+      <p class="text-lg mt-6 text-gray-600 leading-relaxed">
+        SweetBite Cookies menghadirkan cookies premium dengan tekstur lembut,
+        rasa manis yang pas, dan tampilan aesthetic yang cocok untuk hadiah,
+        hampers, ataupun camilan sehari-hari.
+      </p>
+
+      <div class="flex gap-4 mt-8">
+        <button class="bg-gradient-to-r from-pink-400 to-rose-400 hover:scale-105 transition text-white px-7 py-3 rounded-2xl shadow-xl font-semibold">
+          Order Now
+        </button>
+
+        <button class="border border-pink-300 hover:bg-pink-100 transition px-7 py-3 rounded-2xl text-rose-800 font-semibold">
+          Explore Menu
+        </button>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="absolute inset-0 bg-pink-200 rounded-full blur-3xl opacity-40"></div>
+
+      <img
+        src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e"
+        alt="cookies"
+        class="relative rounded-[40px] shadow-2xl w-full h-[500px] object-cover border-8 border-white hover:scale-105 transition duration-500"
+      />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="px-8 md:px-20 py-20">
+    <div class="bg-white/50 backdrop-blur-lg rounded-[40px] p-10 shadow-xl border border-white/40 max-w-5xl mx-auto text-center">
+      <h3 class="text-4xl text-rose-900 mb-6" style="font-family: 'Cormorant Garamond', serif; font-weight: 700;">
+        Tentang Kami
+      </h3>
+
+      <p class="text-lg text-gray-700 leading-relaxed">
+        SweetBite Cookies adalah brand cookies modern yang menggabungkan cita rasa homemade dengan desain dessert yang aesthetic.
+        Kami menggunakan bahan premium untuk menghasilkan cookies yang lembut, lezat, dan memorable di setiap gigitan.
+      </p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="px-8 md:px-20 py-20">
+    <div class="text-center mb-14">
+      <h3 class="text-5xl text-rose-900" style="font-family: 'Cormorant Garamond', serif; font-weight: 700;">Signature Collection</h3>
+      <p class="text-gray-600 mt-4 text-lg">
+        Cookies favorit dengan tampilan aesthetic dan rasa premium.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-white/60 backdrop-blur-lg rounded-[35px] overflow-hidden shadow-xl border border-white/50 transition duration-500 card-hover">
+        <img
+          src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35"
+          class="w-full h-72 object-cover"
+        />
+
+        <div class="p-7">
+          <h4 class="text-2xl font-bold text-rose-900 mb-3">Choco Melt</h4>
+          <p class="text-gray-600 leading-relaxed">
+            Chocolate chip premium dengan isian coklat lumer.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-lg rounded-[35px] overflow-hidden shadow-xl border border-white/50 transition duration-500 card-hover">
+        <img
+          src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e"
+          class="w-full h-72 object-cover"
+        />
+
+        <div class="p-7">
+          <h4 class="text-2xl font-bold text-rose-900 mb-3">Pink Velvet</h4>
+          <p class="text-gray-600 leading-relaxed">
+            Cookies pink velvet dengan cream cheese lembut.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-white/60 backdrop-blur-lg rounded-[35px] overflow-hidden shadow-xl border border-white/50 transition duration-500 card-hover">
+        <img
+          src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+          class="w-full h-72 object-cover"
+        />
+
+        <div class="p-7">
+          <h4 class="text-2xl font-bold text-rose-900 mb-3">Matcha Dream</h4>
+          <p class="text-gray-600 leading-relaxed">
+            Perpaduan matcha premium dengan rasa manis creamy.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="px-8 md:px-20 py-20">
+    <div class="text-center mb-14">
+      <h3 class="text-5xl text-rose-900" style="font-family: 'Cormorant Garamond', serif; font-weight: 700;">Exclusive Services</h3>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gradient-to-b from-pink-100 to-amber-100 rounded-[35px] p-10 text-center shadow-lg hover:scale-105 transition duration-300">
+        <div class="text-6xl mb-5">✦</div>
+        <p class="text-lg font-semibold text-rose-900 leading-relaxed">
+          Custom cookies untuk birthday & wedding
+        </p>
+      </div>
+
+      <div class="bg-gradient-to-b from-pink-100 to-amber-100 rounded-[35px] p-10 text-center shadow-lg hover:scale-105 transition duration-300">
+        <div class="text-6xl mb-5">✧</div>
+        <p class="text-lg font-semibold text-rose-900 leading-relaxed">
+          Pengiriman cepat & aman
+        </p>
+      </div>
+
+      <div class="bg-gradient-to-b from-pink-100 to-amber-100 rounded-[35px] p-10 text-center shadow-lg hover:scale-105 transition duration-300">
+        <div class="text-6xl mb-5">❖</div>
+        <p class="text-lg font-semibold text-rose-900 leading-relaxed">
+          Hampers aesthetic premium
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="px-8 md:px-20 py-20">
+    <div class="bg-gradient-to-r from-rose-300 via-pink-300 to-amber-200 rounded-[40px] p-12 shadow-2xl text-center text-white">
+      <h3 class="text-5xl mb-6" style="font-family: 'Cormorant Garamond', serif; font-weight: 700;">Get In Touch</h3>
+
+      <p class="text-lg mb-3">📍 Jl. Sweet Dessert No. 12</p>
+      <p class="text-lg mb-3">📞 0812-3456-7890</p>
+      <p class="text-lg mb-8">📧 sweetbitecookies@gmail.com</p>
+
+      <button class="bg-white text-rose-700 px-8 py-3 rounded-2xl font-bold shadow-lg hover:scale-105 transition">
+        Send Message
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-8 text-rose-900 font-medium">
+    © 2026 SweetBite Cookies • Crafted Elegantly
+  </footer>
+
+  <!-- Scroll To Top -->
+  <button
+    id="scrollTopBtn"
+    class="hidden fixed bottom-6 right-6 bg-pink-400 hover:bg-pink-500 text-white w-14 h-14 rounded-full shadow-2xl text-2xl transition"
+  >
+    ↑
+  </button>
+
+  <script>
+    const scrollBtn = document.getElementById('scrollTopBtn')
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        scrollBtn.classList.remove('hidden')
+      } else {
+        scrollBtn.classList.add('hidden')
+      }
+    })
+
+    scrollBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      })
+    })
+
+    const cards = document.querySelectorAll('.card-hover')
+
+    cards.forEach(card => {
+      card.addEventListener('mousemove', () => {
+        card.style.transform = 'translateY(-10px) scale(1.03)'
+      })
+
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'translateY(0px) scale(1)'
+      })
+    })
+  </script>
+</body>
+</html>
